@@ -11,12 +11,14 @@ export default function ContactPage() {
   }
 
   return (
-    <main className="min-h-screen p-10">
-      <h1 className="text-3xl font-bold">Contacto</h1>
-
+    <>
+    
+      <h1 className="text-3xl font-bold tracking-tight">Contacto</h1>
+      <p className="mt-3 text-slate-600">
+        Formulario con Server Actions + estado pending en cliente.
+      </p>
       <ContactForm action={sendMessage} />
   
-      
-    </main>
+    </>
   );
 }
