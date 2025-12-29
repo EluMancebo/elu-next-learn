@@ -10,7 +10,7 @@ export default function FooterSignature() {
           
           <div className="footer-panel rounded-2xl overflow-hidden">
             <div className="footer-panel-content flex flex-col items-center justify-center px-6 py-4 text-center">
-              <p className="mb-0.5 mt-8 translate-y-2 -rotate-6 text-base font-semibold text-slate-900 [font-family:var(--font-satisfy)]"> Created by </p>
+              <p className="mb-0.5 mt-8 translate-y-2 -rotate-6 translate-x-3 sm:translate-x-0 text-base font-semibold text-slate-900 [font-family:var(--font-satisfy)]"> Created by </p>
               <div className="flex items-end justify-center gap-4">
                 
               <div className="footer-silueta-box -translate-y-12 translate-x-6 shrink-0">
