@@ -1,69 +1,35 @@
- /* app/globals.css */
+/* app/globals.css */
 @import "tailwindcss";
-
 
 :root {
   --background: #f8fafc;
-  --foreground: #0f172a;
-}
-
-html,
-body {
-  height: 100%;
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-}
-
+  --foreground: #0f172a; }
+html, body{   height: 100%; }
+body {   background: var(--background); color: var(--foreground); }
 /* -----------------------------------------
    FOOTER: pared (solo para la zona firma)
    ----------------------------------------- */
-
-.footer-panel {
-  position: relative;
-  background-color: #f1f5f9; /* bg-slate-100 */
-}
-
+/* Panel de firma: fondo del footer + ladrillo en capa + DIFUMINADO sin "pegote" */
+.footer-panel { position: relative  ; 
+  background-color: #f1f5f9; /* bg-slate-100 */}
 /* LADRILLO en capa */
 .footer-panel::before {
-  content: "";
-  position: absolute;
-  inset: 0;
+  content: ""; position: absolute;   inset: 0;
   pointer-events: none;
-
   background-image: url("/footer/wall.png");
   background-repeat: no-repeat;
   background-position: 48% 55%;
   background-size: 400px auto;
-
   opacity: 0.60; 
-
   -webkit-mask-image: radial-gradient(ellipse at center,
-    rgba(0,0,0,1) 0%,
-    rgba(0,0,0,1) 58%,
-    rgba(0,0,0,0) 82%,
-    rgba(0,0,0,0) 100%);
+    rgba(0,0,0,1) 0%,   rgba(0,0,0,1) 58%,  rgba(0,0,0,0) 82%, rgba(0,0,0,0) 100%);  
   mask-image: radial-gradient(ellipse at center,
-    rgba(0,0,0,1) 0%,
-    rgba(0,0,0,1) 58%,
-    rgba(0,0,0,0) 82%,
-    rgba(0,0,0,0) 100%);
-}
+    rgba(0,0,0,1) 0%, rgba(0,0,0,1) 58%, rgba(0,0,0,0) 82%, rgba(0,0,0,0) 100%);}
 
-.footer-panel-content {
-  position: relative;
-  z-index: 1;
-}
+.footer-panel-content {   position: relative;
+  z-index: 1; }
 
-.footer-silueta-box {
-  width: 72px;
-  height: 96px;
-  position: relative;
-}
-
-
+.footer-silueta-box { width: 72px; height: 96px;   position: relative; }
 /* -----------------------------------------
    FIRMA: animación (paths)
    ----------------------------------------- */
@@ -75,10 +41,8 @@ body {
   stroke-linejoin: round;
   transition: none;
 }
-
 @keyframes firma-write {
   to {
     stroke-dashoffset: 0;
   }
 }
- 

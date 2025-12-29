@@ -81,12 +81,12 @@ export default function AnimatedSignature({
   }, [baseDuration, gap, threshold]);
 return (
     <div ref={rootRef} className={className}>
-      {/* ✅ Sustituye este SVG por TU firma completa con los ids exactos */}
+      
       <svg
         id="firma-elu"
         viewBox="0 0 241 166"
         xmlns="http://www.w3.org/2000/svg"
-        className="h-auto w-40 sm:w-50"
+        className="h-auto w-32 sm:w-40"
       >
 
         <g id="Elu">
