@@ -7,6 +7,7 @@ import { usePathname } from "next/navigation";
 const navItems = [
   { href: "/", label: "Inicio" },
   { href: "/about", label: "Sobre mí" },
+  { href: "/leads", label: "Diagnóstico" },
   { href: "/contact", label: "Contacto" },
 ];
 
@@ -25,7 +26,7 @@ export default function Navbar() {
             DESKTOP / TABLET (>= sm)
             >>>> IGUAL que tu versión “buena” (grid 3 columnas)
            ========================= */}
-        <div className="hidden sm:grid h-40 grid-cols-[160px_1fr_320px] items-center">
+        <div className="hidden sm:grid h-40 grid-cols-[160px_1fr_auto] items-center">
           {/* Logo */}
           <div className="flex items-center justify-start">
             <Image
@@ -57,7 +58,7 @@ export default function Navbar() {
                   key={item.href}
                   href={item.href}
                   className={[
-                    "rounded-full px-5 py-2 text-sm font-medium transition sm:text-base",
+                    "whitespace-nowrap rounded-full px-5 py-2 text-sm font-medium transition sm:text-base",
                     "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-300",
                     active
                       ? "bg-fuchsia-500 text-white shadow-lg shadow-fuchsia-500/25"
